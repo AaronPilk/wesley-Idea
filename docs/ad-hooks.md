@@ -32,6 +32,16 @@ Ad versions (compliant):
 - Visual: macro blade shot fading between vintage prop blueprint and the OVO blade (render: images/blade-warbird.png). Ken Burns pacing, film grain, single piano note. This one is FOR the boomer demo specifically.
 - Product naming option this unlocks: blade gets its own name — "the AeroBlade" — brands the differentiator.
 
+## Hook 7 — The Wrist (ergonomics angle) 🤲
+The insight: whisking is a repetitive-strain motion. Millions of people — arthritis, carpal tunnel, or just age — quietly avoid recipes that need real whisking. This is the OXO Good Grips playbook: design for the hardest-working hands, market to everyone.
+
+Ad versions:
+- "8 eggs for Sunday breakfast used to mean 4 minutes of whisking. Now it's one press."
+- "Designed with grip-comfort in mind — the egg shape fits your palm, the button needs one thumb, your wrist never rotates." (Do NOT make medical claims like 'arthritis-approved' without certification — Arthritis Foundation has an actual Ease of Use certification program worth pursuing later, it's cheap credibility.)
+- UGC: older cook one-handing it while holding a skillet with the other. Caption: "The first kitchen gadget my mom didn't ask me to open."
+
+Design consequence for the spec: grip test with 5th–95th percentile hand sizes AND reduced-grip-strength users; button actuation force ≤3N.
+
 ## Creative rules
 - Lead with texture. Foam = enemy, silky gold pour = hero shot. Every creative needs the pour.
 - Overlay text large and high-contrast — 45+ audience watches muted.
