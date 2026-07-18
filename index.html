@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OVO — The First Mixer Made for Eggs</title>
+<meta name="description" content="Silky scrambled eggs in 15 seconds. No froth. No whisking. OVO is the first handheld mixer designed for eggs — not milk.">
+<style>
+  :root{
+    --yolk:#F5A623; --ink:#1F2321; --cream:#FAF6EF; --shell:#FFFFFF;
+    --robin:#BFE3DE; --terra:#C4714B; --muted:#6B6F6C;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  header{position:sticky;top:0;background:rgba(250,246,239,.92);backdrop-filter:blur(8px);z-index:50;border-bottom:1px solid rgba(0,0,0,.06)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+  .logo{font-weight:800;font-size:1.5rem;letter-spacing:.12em}
+  .logo span{color:var(--yolk)}
+  .btn{display:inline-block;background:var(--ink);color:#fff;padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:700;font-size:1rem;border:none;cursor:pointer;transition:transform .15s ease, background .15s ease}
+  .btn:hover{transform:translateY(-2px);background:#000}
+  .btn.yolk{background:var(--yolk);color:var(--ink)}
+  .btn.yolk:hover{background:#e79912}
+  .btn.small{padding:10px 22px;font-size:.9rem}
+
+  .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:72px 0 56px}
+  .kicker{display:inline-block;background:var(--robin);padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+  h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.08;font-weight:800;margin-bottom:20px}
+  h1 em{font-style:normal;color:var(--yolk)}
+  .sub{font-size:1.15rem;color:var(--muted);margin-bottom:28px;max-width:44ch}
+  .hero-img{border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.12)}
+  .proof{margin-top:22px;font-size:.9rem;color:var(--muted)}
+  .proof b{color:var(--ink)}
+
+  .strip{background:var(--ink);color:#fff;padding:14px 0;font-size:.9rem;text-align:center;letter-spacing:.04em}
+  .strip b{color:var(--yolk)}
+
+  section{padding:72px 0}
+  h2{font-size:clamp(1.7rem,3.5vw,2.4rem);font-weight:800;line-height:1.15;margin-bottom:14px}
+  .lead{color:var(--muted);font-size:1.05rem;max-width:60ch;margin-bottom:40px}
+
+  .versus{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .card{background:var(--shell);border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+  .card h3{font-size:1.2rem;margin-bottom:12px}
+  .card.bad h3{color:#B23B3B}
+  .card.good h3{color:#2E7D4F}
+  .card ul{list-style:none}
+  .card li{padding:8px 0 8px 30px;position:relative;color:var(--muted)}
+  .card.bad li::before{content:"✕";position:absolute;left:0;color:#B23B3B;font-weight:700}
+  .card.good li::before{content:"✓";position:absolute;left:0;color:#2E7D4F;font-weight:700}
+
+  .feat{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .feat.flip .txt{order:2}
+  .feat .img{border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.1)}
+  .flist{list-style:none;margin-top:20px}
+  .flist li{padding:12px 0 12px 40px;position:relative;border-bottom:1px solid rgba(0,0,0,.06)}
+  .flist li::before{content:"";position:absolute;left:8px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--yolk)}
+  .flist b{display:block}
+  .flist span{color:var(--muted);font-size:.95rem}
+
+  .colors{text-align:center}
+  .swatches{display:flex;justify-content:center;gap:14px;margin:26px 0 8px}
+  .sw{width:44px;height:56px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;box-shadow:inset 0 -4px 8px rgba(0,0,0,.12),0 4px 10px rgba(0,0,0,.15)}
+  .sw.white{background:#fff}
+  .sw.speck{background:#F0E9D8;background-image:radial-gradient(#8a7a5c .8px,transparent .9px),radial-gradient(#8a7a5c .6px,transparent .7px);background-size:11px 13px,7px 9px}
+  .sw.robin{background:var(--robin)}
+  .sw.terra{background:var(--terra)}
+  .colors .img{max-width:820px;margin:36px auto 0;border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.1)}
+
+  .cta{background:var(--ink);color:#fff;border-radius:28px;padding:64px 40px;text-align:center}
+  .cta h2{color:#fff}
+  .cta p{color:#B9BDB9;max-width:52ch;margin:0 auto 30px}
+  .price{font-size:2.2rem;font-weight:800;margin-bottom:6px}
+  .price s{color:#777;font-weight:400;font-size:1.3rem;margin-right:10px}
+  .form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  .form input{padding:14px 20px;border-radius:999px;border:none;font-size:1rem;min-width:280px}
+  .fine{font-size:.8rem;color:#8a8e8a;margin-top:16px}
+  #thanks{display:none;margin-top:18px;color:var(--yolk);font-weight:700}
+
+  footer{padding:40px 0;text-align:center;color:var(--muted);font-size:.85rem}
+
+  @media(max-width:820px){
+    .hero,.versus,.feat{grid-template-columns:1fr}
+    .feat.flip .txt{order:0}
+    .hero{padding-top:40px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">OV<span>O</span></div>
+    <a class="btn yolk small" href="#reserve">Get Early Access</a>
+  </div>
+</header>
+
+<section class="hero wrap">
+  <div>
+    <span class="kicker">World's first egg mixer</span>
+    <h1>Silky scrambled eggs in 15 seconds. <em>Zero froth.</em></h1>
+    <p class="sub">Milk frothers whip air into your eggs — that's their whole job. OVO is the first handheld mixer engineered for eggs: high torque, low speed, and a flat blade that blends yolks and whites into smooth gold. No foam. No whisking. No arm workout.</p>
+    <a class="btn" href="#reserve">Reserve the Founder's Batch — 20% off</a>
+    <p class="proof"><b>Founder's batch limited to 200 units.</b> For scrambles, omelets, stir-fry egg wash &amp; custards.</p>
+  </div>
+  <div class="hero-img"><img src="images/hero-white-1.png" alt="OVO egg mixer — stark white ovoid body with stainless steel stem"></div>
+</section>
+
+<div class="strip">🍳 <b>The problem is real:</b> a milk frother spins 14,000 RPM to MAKE foam. Your eggs never stood a chance.</div>
+
+<section class="wrap">
+  <h2>Your frother is sabotaging your breakfast.</h2>
+  <p class="lead">Same size gadget. Completely different machine.</p>
+  <div class="versus">
+    <div class="card bad">
+      <h3>Milk Frother on Eggs</h3>
+      <ul>
+        <li>14,000 RPM whisk head built to inject air</li>
+        <li>Over-froths eggs into foamy, spongy texture</li>
+        <li>Thin 2mm stem flexes and skips in thick egg</li>
+        <li>Exposed button seams collect raw egg</li>
+      </ul>
+    </div>
+    <div class="card good">
+      <h3>OVO Egg Mixer</h3>
+      <ul>
+        <li>High-torque motor tuned to blend, not aerate</li>
+        <li>Flat shear blade — homogeneous, silky eggs</li>
+        <li>Stiff 3mm steel stem powers through 6 eggs</li>
+        <li>One sealed pressure button — nothing seeps in</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="feat">
+    <div class="txt">
+      <h2>Built like an egg. Works like a chef.</h2>
+      <ul class="flist">
+        <li><b>Palm-fit ovoid body</b><span>Stands upright on your counter. Feels like it belongs in an egg carton.</span></li>
+        <li><b>One sealed pressure button</b><span>No seams, no crevices. Press with eggy hands, rinse it under the tap.</span></li>
+        <li><b>Anti-froth flat blade</b><span>Shears whites and yolks together with almost no surface agitation.</span></li>
+        <li><b>USB-C rechargeable</b><span>Weeks of breakfasts per charge. No batteries to hunt down.</span></li>
+      </ul>
+    </div>
+    <div class="img"><img src="images/lifestyle-eggs.png" alt="OVO blending eggs perfectly smooth in a measuring cup"></div>
+  </div>
+</section>
+
+<section class="colors wrap">
+  <h2>Heritage colorways. Limited drops.</h2>
+  <p class="lead" style="margin-left:auto;margin-right:auto">Stark White is forever. Speckled Cream, Robin Blue, and Terracotta hatch in small batches — when they're gone, they're gone.</p>
+  <div class="swatches">
+    <div class="sw white" title="Stark White"></div>
+    <div class="sw speck" title="Speckled Cream"></div>
+    <div class="sw robin" title="Robin Blue"></div>
+    <div class="sw terra" title="Terracotta"></div>
+  </div>
+  <div class="img"><img src="images/heritage-lineup.png" alt="OVO heritage colorway lineup — white, speckled cream, robin blue, terracotta"></div>
+</section>
+
+<section class="wrap" id="reserve">
+  <div class="cta">
+    <h2>Join the Founder's Batch</h2>
+    <p>First 200 units ship at 20% off with a lifetime warranty. Drop your email — no charge until we ship.</p>
+    <div class="price"><s>$29.95</s>$23.95</div>
+    <div class="form">
+      <input type="email" id="email" placeholder="you@email.com" aria-label="Email address">
+      <button class="btn yolk" onclick="reserve()">Reserve Mine</button>
+    </div>
+    <p id="thanks">You're in. 🥚 We'll email you when the founder's batch opens.</p>
+    <p class="fine">No spam. One email when it's ready, maybe two if the speckled one drops early.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">OVO — The First Mixer Made for Eggs · © 2026 · Prototype concept page</div>
+</footer>
+
+<script>
+function reserve(){
+  var e = document.getElementById('email');
+  if(!e.value || e.value.indexOf('@') < 0){ e.style.outline = '2px solid #F5A623'; e.focus(); return; }
+  // TODO: wire to Klaviyo/Mailchimp/Formspark endpoint before running traffic
+  document.getElementById('thanks').style.display = 'block';
+  e.value = '';
+}
+</script>
+
+</body>
+</html>
