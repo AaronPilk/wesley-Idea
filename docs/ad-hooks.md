@@ -21,6 +21,17 @@ Ad versions:
 - Open on old hands beating eggs with a fork (stock/AI) → match cut to OVO doing the same texture in 15 seconds. Tagline: **"Granny's texture. None of the forearm."**
 - Wes's raw fork-motion video (media/) is the reference for the opening shot — reshoot in good light with real eggs when samples arrive.
 
+## Hook 6 — Warbird Blade (Wes's angle) ✈️
+Raw idea from Wes: use WWII fighter propeller engineering (P-51 Mustang / Spitfire) as the blade's design story.
+
+**⚠️ Legal guardrail:** Do NOT claim "based on declassified documents" or imply a licensing/heritage link that doesn't exist — that's an FTC false-advertising exposure and competitors will report it. The compliant move: actually spec the blade with propeller-derived geometry (blade pitch + twist along the span — real, cheap to do in the stamping die), then "inspired by WWII propeller design" is literally true.
+
+Ad versions (compliant):
+- "The same physics that pulled a P-51 Mustang through the sky at 440 mph now pulls your eggs into silk. Propeller-inspired blade. Zero froth."
+- "In 1940 engineers learned to twist a propeller blade so it bites without churning air. We put that idea 6 inches from your skillet."
+- Visual: macro blade shot fading between vintage prop blueprint and the OVO blade (render: images/blade-warbird.png). Ken Burns pacing, film grain, single piano note. This one is FOR the boomer demo specifically.
+- Product naming option this unlocks: blade gets its own name — "the AeroBlade" — brands the differentiator.
+
 ## Creative rules
 - Lead with texture. Foam = enemy, silky gold pour = hero shot. Every creative needs the pour.
 - Overlay text large and high-contrast — 45+ audience watches muted.
